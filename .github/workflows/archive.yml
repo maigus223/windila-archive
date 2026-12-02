@@ -18,4 +18,4 @@ jobs:
         env:
           INTERNET_ARCHIVE_ACCESS_KEY: ${{ secrets.INTERNET_ARCHIVE_ACCESS_KEY }}
           INTERNET_ARCHIVE_SECRET_KEY: ${{ secrets.INTERNET_ARCHIVE_SECRET_KEY }}
-        run: archiver --sitemaps https://windila.org/sitemap.xml --rate-limit-wait 15 --log INFO --if-not-archived-within 30d
+        run: archiver --sitemaps https://windila.org/sitemap.xml --rate-limit-wait 15 --log INFO --if-not-archived-within 6d
